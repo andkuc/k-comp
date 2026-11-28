@@ -16,8 +16,8 @@
           "category": "Contributed",
           "url": "https://raw.githubusercontent.com/andkuc/k-comp/main/board-definition/kcompV2/kcomp-avr-2.0.3.zip",
           "archiveFileName": "kcomp-avr-2.0.3.zip",
-          "checksum": "SHA-256:a523ffeed0752d6734b1940a57245ec80e4a18ae8fbf7832bc2206d661e041b2",
-          "size": "469155",
+          "checksum": "SHA-256:c2c29d27d9b9b960ca3b5d34862ef0a14fff30635aa7c4a40e4bcd4e28c8f582",
+          "size": "507860",
           "help": {
             "online": "https://github.com/andkuc/k-comp"
           },
